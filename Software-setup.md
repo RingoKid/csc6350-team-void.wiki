@@ -6,10 +6,8 @@ Let's get your computer set up with all the tools you need. Follow these steps I
 
 1. Download VS Code: https://code.visualstudio.com/
 2. Install these extensions (Click 'Extensions' on the left sidebar):
-   - Live Server
-   - Vue Language Features
    - GitHub Copilot (we'll set this up later!)
-   - Prettier (makes your code look clean AF)
+   - Prettier (makes your code look clean)
 
 ## 2. Git & GitHub Setup - Your Code's Time Machine! ⏰
 
@@ -21,11 +19,6 @@ Windows Users:
 1. Go to https://git-scm.com/download/win
 2. Download the "64-bit Git for Windows Setup"
 3. Run the installer (use all default settings)
-
-Mac Users:
-1. Open Terminal
-2. Type: git --version
-3. Follow the installation prompts
 
 ### Step 2: Quick Git Check
 1. Open Terminal (Mac) or Command Prompt (Windows)
@@ -81,11 +74,10 @@ Open terminal and run these commands one by one:
 If they all show version numbers - CONGRATS! You're ready to roll! 🎉
 
 ## Having Problems? 
-1. Drop a comment in this channel with:
+1. Drop a comment in the discord channel with:
    - What step you're stuck on
    - Any error messages (copy/paste them!)
    - Screenshot if possible
-2. Tag @teamlead for help!
 
 ## Pro Tips! 💡
 - Restart your computer after installing everything
