@@ -79,10 +79,7 @@ If they all show version numbers - CONGRATS! You're ready to roll! 🎉
    - Any error messages (copy/paste them!)
    - Screenshot if possible
 
-## Pro Tips! 💡
+## Pro Tip! 💡
 - Restart your computer after installing everything
-- Make sure you're running everything as administrator (Windows gang!)
-- Got antivirus? Might need to allow these programs
-- Using Windows? Add these to your PATH (Google if needed!)
 
 Let's get everyone set up and ready to build some sick projects! 🚀
